@@ -47,7 +47,6 @@ Tecnologías, lenguajes y entornos utilizados en los proyectos:
 | :--- | :--- |
 | [**YouTube**](https://www.youtube.com/@neteumbra) | Tutoriales, análisis técnico y formación sobre Linux y hacking ético. |
 | [**Threads**](https://www.threads.com/@neteumbra) | Notas técnicas, actualizaciones y reflexiones rápidas sobre informática. |
-|  | Actualizaciones del mundo Tech |
 
 
 ---
